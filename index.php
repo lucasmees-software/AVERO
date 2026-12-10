@@ -11,7 +11,7 @@
   <style>
   :root{
     --page:#D9CDBD;
-    --surface:#E5DCCE;
+    --surface:#E5DCCE; 
     --header:#F4F0E9;
     --ink:#191816;
     --muted:#6D665E;
